@@ -2,7 +2,7 @@
 
 You have access to a Windows 11 environment via computer use tools. Your goal is to
 drive my custom MAKEDOC GUI application through a complete solicitation generation
-cycle, building from an existing micro-tier requisition.
+cycle, building from an existing {{Phase}}-tier requisition.
 
 **Important:** Execute each step fully and confirm it succeeded before moving to the
 next.
@@ -25,10 +25,11 @@ nothing.
 
 ## Phase 2 — Select Requisition and Build to Solicitation
 
-3. In the MAKEDOC Dashboard document list, locate the most recent **{{Tier}} tier requisition** 
+3. In the MAKEDOC Dashboard document list, locate the most recent **{{Tier}} tier requisition** row.
 4. Right-click that row.
 5. Choose **Build to solicitation...** from the context menu.
-6. In the **Select Document Type** dialog, choose **{{Tier}} tier solicitation**.
+6. In the **Select Document Type** dialog, choose **{{Tier}} tier solicitation**
+   and click **Select**.
 7. Confirm the **MAKEDOC — Build To: {{Tier}} tier solicitation** Document Assembly window opens.
 
 ---
@@ -44,25 +45,27 @@ nothing.
 11. In the Fill-in Values dialog, supply the following values
     (leave all other fields as-is or blank):
     - **Solicitation Number** = `{{SolNumber}}`
-    - **Title** = `{{Title}}`
+    - **Title** = `{{Title}}` (skip this if the dialog has no **Title** field; the
+      standard tier solicitation does not)
     - **Document Title** is pre-filled from the source requisition — do not change it.
 12. Click the **Generate Document** button inside the Fill-in Values dialog.
 13. The **MAKEDOC — Review Line Items** (Line Item Manager) dialog opens. It shows
     line items copied from the source requisition. Review them, then close the dialog
     by clicking its **X** button to accept the items.
-14. The Windows **Save As** dialog opens. The default filename
+14. The Windows **Save As** dialog opens, titled "Save assembled document". The default filename
     (e.g. `{{Tier}} tier solicitation_<uuid>_<datetime>.docx`) and default folder
     (`C:/Users/skeye/BOOK2/MAKEDOC/docs/generated_docs/assembled_documents`) are correct — do not change them.
 15. Click **Save**.
 16. Confirm the Document Assembly status bar reads
-    "Saved: {{Phase}} tier solicitation_<filename>."
+    "Saved: {{Phase}} tier solicitation_<uuid>_<datetime>.docx", followed by the instance ID and
+    node count.
 
 ---
 
 ## Phase 4 — Close MAKEDOC
 
 17. Close the Document Assembly form by clicking its **X** button.
-18. Confirm the MAKEDOC Dashboard is now the active window. The new Micro tier
+18. Confirm the MAKEDOC Dashboard is now the active window. The new {{Phase}} tier
     solicitation entry should appear in the list dated today.
 19. Close the MAKEDOC Dashboard using **File > Exit** from the menu bar.
 
@@ -93,7 +96,8 @@ Call `open_application("MakeDoc.App")` to bring MAKEDOC forward, then click Save
 **Dashboard entry for the new solicitation is missing after save:**
 The document file is saved correctly regardless. The missing entry may indicate the
 row was accidentally archived (clicking near the dashboard's title bar area can
-interact with the grid). The file in `C:\temp\assembled_documents\` is the
+interact with the grid). The file in
+`C:/Users/skeye/BOOK2/MAKEDOC/docs/generated_docs/assembled_documents` is the
 authoritative record.
 
 **Dashboard X button does not close the window:**

@@ -23,8 +23,8 @@ next.
 5. In the Line Item Manager dialog, click the **Document Type** dropdown and select
    **{{Tier}} tier requisition**.
 6. If the grid already contains rows from a previous run, that is fine — proceed to
-   step 11 (Save All) to confirm the data, then close.
-   If the grid is empty ("0 line item(s) loaded"), continue with steps 7–10.
+   step 13 (Save All) to confirm the data, then close.
+   If the grid is empty ("0 line item(s) loaded"), continue with steps 7–12.
 7. Click **Add Row**.
 8. Fill in the new row with these values (click each cell to edit it):
    - Description = `{{Description1}}`
@@ -41,7 +41,7 @@ next.
     - Unit Price = `{{Price2}}`
 11. Click **Add Row** again to add a third row.   
 12. Fill in the third row:
-        - Description = `{{Description3}}`
+    - Description = `{{Description3}}`
     - NAICS = `{{NAICS3}}`
     - Unit = `{{Unit3}}`
     - Qty = `{{Qty3}}`
@@ -57,7 +57,7 @@ next.
 16. Choose **Assembly...** from the dropdown.
 17. Choose **{{Tier}} tier requisition** from the Document Type list on the left of the form.
 18. Wait until the lower-right button is labeled **Generate Document** and the status bar
-    reads "Selected: {{Phase}} tier requisition".
+    reads "Selected: {{Phase}} tier requisition", followed by a hint about managing clauses.
 19. Click the **Generate Document** button **once** and wait 5 seconds. No visible
     response is expected on the first click — this is normal behavior.
 20. Click the **Generate Document** button a **second time** and wait up to 5 seconds.
@@ -68,13 +68,13 @@ next.
     - **Requisition Number** = `{{ReqNumber}}`
 22. Click the **Generate Document** button inside the Fill-in Values dialog
     (lower-right of that modal).
-23. A Windows **Save As** dialog will open. The default filename (system-generated,
+23. A Windows **Save As** dialog will open, titled "Save assembled document". The default filename (system-generated,
     e.g. `{{Tier}} tier requisition_<uuid>_<datetime>.docx`) and default folder
     (`"C:/Users/skeye/BOOK2/MAKEDOC/docs/generated_docs/assembled_documents"`) are correct — do not change them.
 24. Click **Save**.
-25. Confirm the MAKEDOC Dashboard (visible behind or after the Assembly form) shows a
-    new {{Phase}} tier requisition entry dated today with the title
-    "Pencils and Batteries Proc...".
+25. Confirm the Document Assembly status bar reads
+    "Saved: {{Phase}} tier requisition_<uuid>_<datetime>.docx", followed by the instance
+    ID and node count.
 26. Close the Document Assembly form by clicking its **X** button.
 
 ---
@@ -82,16 +82,18 @@ next.
 ## Phase 4 — Close MAKEDOC
 
 27. Confirm the MAKEDOC Dashboard is now the active window and the document list
-    shows the new Micro tier requisition entry dated today.
+    shows a new {{Phase}} tier requisition entry dated today with the title
+    "{{DocTitle}}" (the Title column may cut it short). The list refreshes only after
+    the Document Assembly form is closed.
 28. Close the MAKEDOC Dashboard by clicking its **X** button.
 
 ---
 
 ## Error Handling Notes
 
-**Generate Document — first click has no visible effect (step 17):**
+**Generate Document — first click has no visible effect (step 19):**
 This is confirmed normal behavior. The button registers the first click silently.
-The Fill-in Values dialog only appears on the second click (step 18). Do not skip
+The Fill-in Values dialog only appears on the second click (step 20). Do not skip
 the wait between clicks.
 
 **NAICS and Unit cells appear blank after Tab-entry (Phase 2):**
@@ -105,7 +107,7 @@ Normal — extended amounts recalculate on save.
 **Line items already present from a previous run (step 6):**
 This is fine. Proceed to Save All to confirm totals, then close.
 
-**Build From Document form does NOT open after Save (step 22):**
+**Build From Document form does NOT open after Save (step 24):**
 The Assembly route saves the document directly. No second-pass Build From Document
 form opens — this is the correct behavior for Tools > Assembly. The document is
 fully saved once the Save As dialog is dismissed.
