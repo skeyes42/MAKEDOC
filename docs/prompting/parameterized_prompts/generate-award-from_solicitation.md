@@ -1,8 +1,8 @@
-# Generate a Award from a Solicitation
+# Generate an Award from a Solicitation
 
 You have access to a Windows 11 environment via computer use tools. Your goal is to
-drive my custom MAKEDOC GUI application through a complete solicitation generation
-cycle, building from an existing {{Phase}}-tier requisition.
+drive my custom MAKEDOC GUI application through a complete award generation
+cycle, building from an existing {{Phase}}-tier solicitation.
 
 **Important:** Execute each step fully and confirm it succeeded before moving to the
 next.
@@ -23,17 +23,18 @@ nothing.
 
 ---
 
-## Phase 2 — Select Requisition and Build to Solicitation
+## Phase 2 — Select Solicitation and Build to Award
 
-3. In the MAKEDOC Dashboard document list, locate the most recent **{{Tier}} tier solicitation** row 
+3. In the MAKEDOC Dashboard document list, locate the most recent **{{Tier}} tier solicitation** row.
 4. Right-click that row.
 5. Choose **Build to award...** from the context menu.
-6. In the **Select Document Type** dialog, choose **{{Tier}} tier award**.
+6. In the **Select Document Type** dialog, choose **{{Tier}} tier award**
+   and click **Select**.
 7. Confirm the **MAKEDOC — Build To: {{Tier}} tier award** Document Assembly window opens.
 
 ---
 
-## Phase 3 — Generate the Solicitation
+## Phase 3 — Generate the Award
 
 8. Drag the Document Assembly window to the **left side of the screen** so the
    Generate Document button (lower-right of the form) is in the center of the
@@ -43,27 +44,30 @@ nothing.
     dialog should appear immediately (one click is sufficient in the Build To route).
 11. In the Fill-in Values dialog, supply the following values
     (leave all other fields as-is or blank):
-    - **Award Number** = `{{AwdNumber}}`
-    - **Title** = `{{Title}}`
-    - **Document Title** is pre-filled from the source requisition — do not change it.
+    - Award number = `{{AwdNumber}}`. The field label depends on the tier:
+      **PO Number** (micro), **Award Number** (standard) or **Contract Number** (complex).
+    - **Title** = `{{Title}}` (skip this if the dialog has no **Title** field; the
+      standard tier award does not)
+    - **Document Title** is pre-filled from the source solicitation — do not change it.
 12. Click the **Generate Document** button inside the Fill-in Values dialog.
 13. The **MAKEDOC — Review Line Items** (Line Item Manager) dialog opens. It shows
-    line items copied from the source requisition. Review them, then close the dialog
+    line items copied from the source solicitation. Review them, then close the dialog
     by clicking its **X** button to accept the items.
-14. The Windows **Save As** dialog opens. The default filename
+14. The Windows **Save As** dialog opens, titled "Save assembled document". The default filename
     (e.g. `{{Tier}} tier award_<uuid>_<datetime>.docx`) and default folder
     (`C:/Users/skeye/BOOK2/MAKEDOC/docs/generated_docs/assembled_documents`) are correct — do not change them.
 15. Click **Save**.
 16. Confirm the Document Assembly status bar reads
-    "Saved: {{Phase}} tier award_<filename>."
+    "Saved: {{Phase}} tier award_<uuid>_<datetime>.docx", followed by the instance ID and
+    node count.
 
 ---
 
 ## Phase 4 — Close MAKEDOC
 
 17. Close the Document Assembly form by clicking its **X** button.
-18. Confirm the MAKEDOC Dashboard is now the active window. The new Micro tier
-    solicitation entry should appear in the list dated today.
+18. Confirm the MAKEDOC Dashboard is now the active window. The new {{Phase}} tier
+    award entry should appear in the list dated today.
 19. Close the MAKEDOC Dashboard using **File > Exit** from the menu bar.
 
 ---
@@ -90,10 +94,11 @@ present in the database and will be written to the document. Close with X to pro
 **Save As dialog appears behind MAKEDOC window:**
 Call `open_application("MakeDoc.App")` to bring MAKEDOC forward, then click Save.
 
-**Dashboard entry for the new solicitation is missing after save:**
+**Dashboard entry for the new award is missing after save:**
 The document file is saved correctly regardless. The missing entry may indicate the
 row was accidentally archived (clicking near the dashboard's title bar area can
-interact with the grid). The file in `C:\temp\assembled_documents\` is the
+interact with the grid). The file in
+`C:/Users/skeye/BOOK2/MAKEDOC/docs/generated_docs/assembled_documents` is the
 authoritative record.
 
 **Dashboard X button does not close the window:**
