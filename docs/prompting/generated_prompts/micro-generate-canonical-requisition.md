@@ -57,7 +57,7 @@ next.
 16. Choose **Assembly...** from the dropdown.
 17. Choose **micro tier requisition** from the Document Type list on the left of the form.
 18. Wait until the lower-right button is labeled **Generate Document** and the status bar
-    reads "Selected: requisition tier requisition".
+    reads "Selected: Micro tier requisition".
 19. Click the **Generate Document** button **once** and wait 5 seconds. No visible
     response is expected on the first click — this is normal behavior.
 20. Click the **Generate Document** button a **second time** and wait up to 5 seconds.
@@ -73,7 +73,7 @@ next.
     (`"C:/Users/skeye/BOOK2/MAKEDOC/docs/generated_docs/assembled_documents"`) are correct — do not change them.
 24. Click **Save**.
 25. Confirm the MAKEDOC Dashboard (visible behind or after the Assembly form) shows a
-    new requisition tier requisition entry dated today with the title
+    new Micro tier requisition entry dated today with the title
     "Pencils and Batteries Proc...".
 26. Close the Document Assembly form by clicking its **X** button.
 

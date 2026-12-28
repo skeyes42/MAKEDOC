@@ -2,7 +2,7 @@
   "DocTitle": "Buy pencils, batteries and rulers",
   "ReqNumber": "123456789",
   "Tier": "complex",
-  "Phase": "requisition",
+  "Phase": "Complex",
   "FromPhase": "",
   "ToPhase": "",
   "lineItems": [

@@ -1,8 +1,10 @@
 {
   "DocTitle": "Buy pencils, batteries and rulers",
   "ReqNumber": "123456789",
+  "AwdNumber": "128345878",
+  "Title": "Award pencils, batteries and rulers",
   "Tier": "micro",
-  "Phase": "",
+  "Phase": "Micro",
   "ToPhase": "award",
   "FromPhase": "solicitation",
   "lineItems": [
