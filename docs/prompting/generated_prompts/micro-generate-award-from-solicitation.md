@@ -2,7 +2,7 @@
 
 You have access to a Windows 11 environment via computer use tools. Your goal is to
 drive my custom MAKEDOC GUI application through a complete solicitation generation
-cycle, building from an existing -tier requisition.
+cycle, building from an existing Micro-tier requisition.
 
 **Important:** Execute each step fully and confirm it succeeded before moving to the
 next.
@@ -43,8 +43,8 @@ nothing.
     dialog should appear immediately (one click is sufficient in the Build To route).
 11. In the Fill-in Values dialog, supply the following values
     (leave all other fields as-is or blank):
-    - **Award Number** = `{{AwdNumber}}`
-    - **Title** = `{{Title}}`
+    - **Award Number** = `128345878`
+    - **Title** = `Award pencils, batteries and rulers`
     - **Document Title** is pre-filled from the source requisition — do not change it.
 12. Click the **Generate Document** button inside the Fill-in Values dialog.
 13. The **MAKEDOC — Review Line Items** (Line Item Manager) dialog opens. It shows
@@ -55,7 +55,7 @@ nothing.
     (`C:/Users/skeye/BOOK2/MAKEDOC/docs/generated_docs/assembled_documents`) are correct — do not change them.
 15. Click **Save**.
 16. Confirm the Document Assembly status bar reads
-    "Saved:  tier award_<filename>."
+    "Saved: Micro tier award_<filename>."
 
 ---
 

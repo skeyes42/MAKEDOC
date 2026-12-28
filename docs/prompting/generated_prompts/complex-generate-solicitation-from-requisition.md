@@ -43,8 +43,8 @@ nothing.
     dialog should appear immediately (one click is sufficient in the Build To route).
 11. In the Fill-in Values dialog, supply the following values
     (leave all other fields as-is or blank):
-    - **Solicitation Number** = `{{SolNumber}}`
-    - **Title** = `{{Title}}`
+    - **Solicitation Number** = `444446666`
+    - **Title** = `Solicit pencils, batteries and rulers`
     - **Document Title** is pre-filled from the source requisition — do not change it.
 12. Click the **Generate Document** button inside the Fill-in Values dialog.
 13. The **MAKEDOC — Review Line Items** (Line Item Manager) dialog opens. It shows
@@ -55,7 +55,7 @@ nothing.
     (`C:/Users/skeye/BOOK2/MAKEDOC/docs/generated_docs/assembled_documents`) are correct — do not change them.
 15. Click **Save**.
 16. Confirm the Document Assembly status bar reads
-    "Saved:  tier solicitation_<filename>."
+    "Saved: Complex tier solicitation_<filename>."
 
 ---
 

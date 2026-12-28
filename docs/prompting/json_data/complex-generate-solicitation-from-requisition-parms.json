@@ -1,7 +1,9 @@
 {
   "DocTitle": "Buy pencils, batteries and rulers",
   "ReqNumber": "123456789",
-  "Phase": "",
+  "SolNumber": "444446666",
+  "Title": "Solicit pencils, batteries and rulers",
+  "Phase": "Complex",
   "ToPhase": "solicitation",
   "FromPhase": "requisition",
   "Tier": "complex",

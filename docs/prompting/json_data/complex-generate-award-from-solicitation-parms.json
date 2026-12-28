@@ -1,10 +1,12 @@
 {
   "DocTitle": "Buy pencils, batteries and rulers",
   "ReqNumber": "123456789",
+  "AwdNumber": "555599999",
+  "Title": "Award pencils, batteries and rulers",
   "Tier": "complex",
   "ToPhase": "award",
   "FromPhase": "solicitation",
-  "Phase": "",
+  "Phase": "Complex",
   "lineItems": [
     {
       "Description": "Pencils",
